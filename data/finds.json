@@ -1,0 +1,40 @@
+{
+  "affiliateTag": "uksmartfin04c-21",
+  "products": [
+    {
+      "asin": "B0CY1GCYHV",
+      "name": "MQFORU 48-in-1 Cordless Electric Screwdriver",
+      "price": "£14.99",
+      "category": "DIY & Tools",
+      "description": "Compact USB-rechargeable precision screwdriver set with 48 magnetic bits and LED work light, great for flat-pack, electronics, and quick jobs around the house."
+    },
+    {
+      "asin": "B07T1XL4ZS",
+      "name": "WEARXI Magnetic Wristband Tool Holder",
+      "price": "£11.99",
+      "category": "DIY & Tools",
+      "description": "Strong 15-magnet wristband that holds screws, nails, and drill bits right where you need them when you're up a ladder or under a sink."
+    },
+    {
+      "asin": "B08TC8W69J",
+      "name": "ThermoPro TP03H Instant-Read Meat Thermometer",
+      "price": "£8.45",
+      "category": "Home & Kitchen",
+      "description": "Waterproof digital folding probe with backlit screen that reads in 3–4 seconds for Sunday roasts, air fryers, and BBQs."
+    },
+    {
+      "asin": "B0DPG6SNV1",
+      "name": "CIRCLE JOY Rechargeable Handheld Milk Frother",
+      "price": "£11.66–£13.99",
+      "category": "Home & Kitchen",
+      "description": "USB-C rechargeable 3-speed stainless whisk for café-style lattes, cappuccinos, and hot chocolate at home without buying AA batteries."
+    },
+    {
+      "asin": "B08FSP1WQ7",
+      "name": "Jsdoin 27\" 2-in-1 Snow Brush & Ice Scraper",
+      "price": "£8.49",
+      "category": "Car & Seasonal",
+      "description": "Detachable heavy-duty ice scraper and pivoting snow brush with foam grip that clears frosty UK windscreens in seconds."
+    }
+  ]
+}
