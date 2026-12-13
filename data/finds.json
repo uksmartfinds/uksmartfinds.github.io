@@ -16,18 +16,60 @@
       "description": "Strong 15-magnet wristband that holds screws, nails, and drill bits right where you need them when you're up a ladder or under a sink."
     },
     {
+      "asin": "B019MDJZH4",
+      "name": "WORKPRO 5-Piece Mini Pliers Set with Organizer Pouch",
+      "price": "£15.29",
+      "category": "DIY & Tools",
+      "description": "Linesman, long nose, diagonal, end-cutting and needle nose mini pliers in a zip pouch — handy for crafts, jewellery, electrics and fiddly fixes around the house."
+    },
+    {
+      "asin": "B097SZ1F7W",
+      "name": "KAIWEETS 3-in-1 Wire Stripper & Crimping Tool",
+      "price": "£12.10",
+      "category": "DIY & Tools",
+      "description": "Self-adjusting wire stripper, cable cutter and terminal crimper in one SK5 steel tool with tension control, great for rewiring plugs, lights and car electrics."
+    },
+    {
+      "asin": "B0D31B4YRQ",
+      "name": "EZARC Cordless Hot Glue Gun with 30 Glue Sticks",
+      "price": "£26.97",
+      "category": "DIY & Tools",
+      "description": "Rechargeable 2500 mAh mini glue gun that heats in 15 seconds with auto power-off, perfect for quick repairs, crafts and Christmas decorations with no trailing cable."
+    },
+    {
       "asin": "B08TC8W69J",
       "name": "ThermoPro TP03H Instant-Read Meat Thermometer",
       "price": "£8.45",
-      "category": "Home & Kitchen",
+      "category": "Food & Cooking",
       "description": "Waterproof digital folding probe with backlit screen that reads in 3–4 seconds for Sunday roasts, air fryers, and BBQs."
     },
     {
       "asin": "B0DPG6SNV1",
       "name": "CIRCLE JOY Rechargeable Handheld Milk Frother",
       "price": "£11.66–£13.99",
-      "category": "Home & Kitchen",
+      "category": "Food & Cooking",
       "description": "USB-C rechargeable 3-speed stainless whisk for café-style lattes, cappuccinos, and hot chocolate at home without buying AA batteries."
+    },
+    {
+      "asin": "B00HEZ888K",
+      "name": "OXO Good Grips Garlic Press with Built-In Cleaner",
+      "price": "£23.27",
+      "category": "Food & Cooking",
+      "description": "Big-capacity stainless garlic press with soft non-slip handles and a flip-out cleaner that pushes the skins out — dishwasher safe and nearly 37,000 ratings."
+    },
+    {
+      "asin": "B000YDO2LG",
+      "name": "OXO Good Grips Handheld Mandoline Slicer",
+      "price": "£15.19",
+      "category": "Food & Cooking",
+      "description": "Compact adjustable mandoline with three thickness settings for even slices of cucumber, potatoes and onions in seconds — folds flat in the drawer."
+    },
+    {
+      "asin": "B01B81R34U",
+      "name": "Ninja Express Chop Mini Herb & Vegetable Chopper (NJ1002UKBK)",
+      "price": "£29.00",
+      "category": "Food & Cooking",
+      "description": "One-touch mini chopper that minces onions, herbs and garlic and blitzes dips, sauces and purées in seconds — takes the tears out of weeknight cooking."
     },
     {
       "asin": "B08FSP1WQ7",
@@ -35,6 +77,20 @@
       "price": "£8.49",
       "category": "Car & Seasonal",
       "description": "Detachable heavy-duty ice scraper and pivoting snow brush with foam grip that clears frosty UK windscreens in seconds."
+    },
+    {
+      "asin": "B0BCQ8VYCS",
+      "name": "LYVANAS Car Ice Scraper with Glove",
+      "price": "£10.99",
+      "category": "Car & Seasonal",
+      "description": "Fleece-lined waterproof glove with built-in ice scraper so your hand stays warm and dry clearing frosty UK windscreens."
+    },
+    {
+      "asin": "B00I3VKBJS",
+      "name": "Pingi Reusable Car Dehumidifier Bag",
+      "price": "£8.33",
+      "category": "Car & Seasonal",
+      "description": "Dashboard moisture absorber that stops inside windscreen condensation overnight and recharges in the microwave."
     }
   ]
 }
