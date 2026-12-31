@@ -82,6 +82,62 @@
       "image": "https://m.media-amazon.com/images/I/61UAVhDqqeL._AC_SL1500_.jpg"
     },
     {
+      "asin": "B0HDCM1MVH",
+      "name": "Blukar Gen 2 Rechargeable Head Torch",
+      "price": "£11.99",
+      "category": "DIY & Tools",
+      "description": "USB-C rechargeable head torch with spotlight and floodlight settings, adjustable dimming and motion-sensor modes. The tilting lamp head and elastic headband make it suitable for dark walks, repairs and camping.",
+      "image": "https://m.media-amazon.com/images/I/61QufE7whLL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B00OE45MVK",
+      "name": "Belkin 8-Way Surge Protected Extension Lead with 2 USB Ports (2m)",
+      "price": "£23.99",
+      "category": "DIY & Tools",
+      "description": "White surge-protected extension lead with eight UK sockets and two USB-A charging ports sharing 2.4A. Includes a 2m cable and a recessed power switch.",
+      "image": "https://m.media-amazon.com/images/I/61J+NAERsfL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B0B5ZYF2CX",
+      "name": "WEARXI Adjustable Magnetic Wristband with 15 Magnets",
+      "price": "£15.99",
+      "category": "DIY & Tools",
+      "description": "Adjustable tool wristband with 15 built-in magnets to keep screws, bits and small metal tools within reach during DIY and repairs.",
+      "image": "https://m.media-amazon.com/images/I/718-OWTrUBL._AC_SL1200_.jpg"
+    },
+    {
+      "asin": "B0F1C56SR1",
+      "name": "Gritin Rechargeable Under Cabinet Kitchen Lights (2 Pack)",
+      "price": "£15.29",
+      "category": "DIY & Tools",
+      "description": "Pair of rechargeable motion-sensor lights with three colour temperatures and five brightness levels. Choose between motion-activated and other lighting modes for kitchens, cupboards or hallways.",
+      "image": "https://m.media-amazon.com/images/I/71ZBr2vgnlL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B07YM78RZH",
+      "name": "Amazon Basics Heavy Duty Sealant Caulking Gun (310 ml)",
+      "price": "£8.35",
+      "category": "DIY & Tools",
+      "description": "Heavy-duty caulking gun for 310ml sealant cartridges, with a 12:1 thrust ratio and a revolving steel frame that lets the cartridge rotate. Aluminium handle with a rubber-coated grip.",
+      "image": "https://m.media-amazon.com/images/I/516UTAeIi3L._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B002OPMN8G",
+      "name": "STANLEY FATMAX Magnetic Torpedo Level, 250mm",
+      "price": "£14.99",
+      "category": "DIY & Tools",
+      "description": "Compact 250mm torpedo level with a die-cast aluminium body, three vials and a magnetic base for holding it against metal surfaces while checking levels.",
+      "image": "https://m.media-amazon.com/images/I/51Z7+LAzZwL._AC_SL1000_.jpg"
+    },
+    {
+      "asin": "B0B9C8PWRK",
+      "name": "Radiator Foil Reflector Panels, 5m x 60cm",
+      "price": "£10.99",
+      "category": "DIY & Tools",
+      "description": "Reflective 3mm foil to fit behind radiators, supplied as a 5m x 60cm folded pack with 12 adhesive pads. Measure the space and cut the foil to size.",
+      "image": "https://m.media-amazon.com/images/I/81BFwI-j+qL._AC_SL1500_.jpg"
+    },
+    {
       "asin": "B08TC8W69J",
       "name": "ThermoPro TP03H Instant-Read Meat Thermometer",
       "price": "£8.45",
@@ -152,6 +208,46 @@
       "category": "Food & Cooking",
       "description": "Pair of USB-C rechargeable electric grinders with a ceramic grinding core, adjustable coarseness and a 150ml see-through chamber. One-button, one-handed grinding with a built-in LED light for evening meals.",
       "image": "https://m.media-amazon.com/images/I/71OK2BhDZIL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B0CN6FYFVG",
+      "name": "Reusable Silicone Air Fryer Liners (2 Pack)",
+      "price": "£9.99",
+      "category": "Food & Cooking",
+      "description": "Two reusable silicone liners for compatible 7.6L to 9.5L dual-basket air fryers, including selected Ninja and Tower models. Keeps food separate from the basket to make cleaning easier; check your basket size before buying.",
+      "image": "https://m.media-amazon.com/images/I/616ccpumQqL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B009KCFHAW",
+      "name": "OXO Good Grips Salad Spinner",
+      "price": "£29.60",
+      "category": "Food & Cooking",
+      "description": "Salad spinner for drying lettuce, herbs and other greens, with a one-handed pump and a brake button to stop the basket. The pump locks flush with the lid for compact storage.",
+      "image": "https://m.media-amazon.com/images/I/71A98Pq8eqL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B07DCQXP5P",
+      "name": "Double-Sided Magnetic Knife Holder for Refrigerator (43cm)",
+      "price": "£29.95",
+      "category": "Food & Cooking",
+      "description": "Stainless steel 43cm magnetic knife bar that attaches to a refrigerator, with a double-sided design for holding knives. Helps free up worktop and drawer space.",
+      "image": "https://m.media-amazon.com/images/I/71Ymp5oLQ0L._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B00JOV3YDG",
+      "name": "Thermos Stainless King Matt Black Drinks Flask (1.2L)",
+      "price": "£19.99",
+      "category": "Food & Cooking",
+      "description": "1.2-litre vacuum-insulated flask with stainless steel inside and out, for taking hot or cold drinks to work or on days out. Matte black finish with a serving cup lid.",
+      "image": "https://m.media-amazon.com/images/I/61KSEk1epBL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B09KCCDDFL",
+      "name": "TempPro TP03H Instant-Read Meat Thermometer",
+      "price": "£9.48",
+      "category": "Food & Cooking",
+      "description": "Digital cooking thermometer with a 10cm stainless steel probe and an IPX6 water-resistance rating. The lock function holds the temperature reading after the probe is removed from food.",
+      "image": "https://m.media-amazon.com/images/I/61Kv3GBKLyL._SL1500_.jpg"
     },
     {
       "asin": "B08FSP1WQ7",
@@ -232,6 +328,54 @@
       "category": "Car & Seasonal",
       "description": "Two independent rechargeable hand warmers wrapped in a thermally conductive silicone sleeve for full-surface warmth, with 3 heat settings and up to 11 hours per warmer on the lowest setting. Slim enough for a pocket or glove on cold walks.",
       "image": "https://m.media-amazon.com/images/I/51PBnRyq45L._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B0CP28NYWJ",
+      "name": "Auto Hooks PU Leather Car Headrest Hangers (2 Pack, Black)",
+      "price": "£12.99",
+      "category": "Car & Seasonal",
+      "description": "Pair of faux-leather car headrest hooks with a metal core for hanging handbags, groceries and coats. The side-opening design fits without removing the headrest, and the hooks rotate 360°.",
+      "image": "https://m.media-amazon.com/images/I/612R8d7lebL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B077YPC19M",
+      "name": "ANSIO Wardrobe Dehumidifier Disposable Hanging Bags (Pack of 12)",
+      "price": "£9.95",
+      "category": "Car & Seasonal",
+      "description": "Twelve disposable hanging moisture absorbers for reducing dampness in wardrobes, caravans, boats and garages. Each bag lasts around four to six weeks, depending on humidity.",
+      "image": "https://m.media-amazon.com/images/I/71Fha61RKTL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B0FLCL9LQY",
+      "name": "NACKEO Star03 12V Jump Starter with 160 PSI Air Compressor",
+      "price": "£38.50",
+      "category": "Car & Seasonal",
+      "description": "Portable 12V jump starter supplied with jumper cables, combining a 160 PSI air compressor, an LED light and a power bank. Has inflation modes for cars, motorcycles, bicycles and balls.",
+      "image": "https://m.media-amazon.com/images/I/81vyzd1t8rL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B07Z3HB7DR",
+      "name": "MOTOPOWER MP69033 OBD2 Scanner Car Engine Code Reader",
+      "price": "£22.50",
+      "category": "Car & Seasonal",
+      "description": "Plug-in OBD2 engine fault code reader with a built-in diagnostic code lookup library. Supports OBD II protocols and works without an app, Wi-Fi or a separate battery.",
+      "image": "https://m.media-amazon.com/images/I/71iuZorpBIL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B0DHQSQYTR",
+      "name": "MOTOPOWER MP69033 Pro OBD2 Scanner with Battery Tester",
+      "price": "£25.21",
+      "category": "Car & Seasonal",
+      "description": "OBD2 engine fault code reader with a built-in code lookup library, plus battery and alternator testing. Plugs directly into the vehicle and works without an app or Wi-Fi.",
+      "image": "https://m.media-amazon.com/images/I/71aJkkna9fL._AC_SL1500_.jpg"
+    },
+    {
+      "asin": "B001AZ96JK",
+      "name": "Autoglym Hi-Tech Finishing Cloth, Microfibre Car Detailing Cloth (40 x 40cm)",
+      "price": "£12.25",
+      "category": "Car & Seasonal",
+      "description": "Reusable 40 x 40cm microfibre cloth designed for buffing cars to a shine. Fold it into quarters to get eight clean surfaces, and wash it for use at your next car clean.",
+      "image": "https://m.media-amazon.com/images/I/61UdiDc2WrL._AC_SL1400_.jpg"
     },
     {
       "asin": "B0084M66QS",
